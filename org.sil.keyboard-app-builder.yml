@@ -87,8 +87,8 @@ modules:
       - type: file
         only-arches:
           - x86_64
-        url: https://sil-app-builders-linux-artifacts.s3.amazonaws.com/master/161/keyboard-app-builder.tgz
-        sha256: bb96dc9389a4bc870c2a93f8b2be5f49bc545f18c99ce25df8445afe1fa7e458
+        url: https://sil-app-builders-linux-artifacts.s3.amazonaws.com/master/168/keyboard-app-builder.tgz
+        sha256: 5d7eafb316a7ff091af9c569586c7d1eb9e17e3025dc881815892058192479c3
         x-checker-data:
           type: json
           url: https://sil-app-builders-linux-artifacts.s3.amazonaws.com/latest/flatpak.json
